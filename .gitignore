@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Build artifacts
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Reports
+report.json
